@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <projectDescription>
+<<<<<<< HEAD
 	<name>Serialization</name>
+=======
+	<name>ObjectConvertion</name>
+>>>>>>> 0ca1a1e8bfdb729ba912b65e3e4bd81c835dd5d9
 	<comment></comment>
 	<projects>
 	</projects>

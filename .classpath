@@ -28,7 +28,10 @@
 	</classpathentry>
 	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-1.8">
 		<attributes>
+<<<<<<< HEAD
 			<attribute name="module" value="true"/>
+=======
+>>>>>>> 0ca1a1e8bfdb729ba912b65e3e4bd81c835dd5d9
 			<attribute name="maven.pomderived" value="true"/>
 		</attributes>
 	</classpathentry>
@@ -38,7 +41,13 @@
 		</attributes>
 	</classpathentry>
 	<classpathentry kind="lib" path="C:/Users/HARISH JAYARAJ P/Downloads/jackson-core-2.18.2.jar"/>
+<<<<<<< HEAD
 	<classpathentry kind="lib" path="C:/Users/HARISH JAYARAJ P/Downloads/jackson-databind-2.18.2.jar"/>
 	<classpathentry kind="lib" path="C:/Users/HARISH JAYARAJ P/Downloads/jackson-annotations-2.18.2.jar"/>
+=======
+	<classpathentry kind="lib" path="C:/Users/HARISH JAYARAJ P/Downloads/jackson-annotations-2.18.2.jar"/>
+	<classpathentry kind="lib" path="C:/Users/HARISH JAYARAJ P/Downloads/jackson-databind-2.18.2.jar"/>
+	<classpathentry kind="lib" path="C:/Users/HARISH JAYARAJ P/Downloads/mysql-connector-j-9.5.0.zip"/>
+>>>>>>> 0ca1a1e8bfdb729ba912b65e3e4bd81c835dd5d9
 	<classpathentry kind="output" path="target/classes"/>
 </classpath>

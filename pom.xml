@@ -3,11 +3,19 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>Test.com</groupId>
+<<<<<<< HEAD
   <artifactId>Serialization</artifactId>
   <version>0.0.1-SNAPSHOT</version>
   <packaging>jar</packaging>
 
   <name>Serialization</name>
+=======
+  <artifactId>Translations</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+  <packaging>jar</packaging>
+
+  <name>Translations</name>
+>>>>>>> 0ca1a1e8bfdb729ba912b65e3e4bd81c835dd5d9
   <url>http://maven.apache.org</url>
 
   <properties>
@@ -15,6 +23,21 @@
   </properties>
 
   <dependencies>
+<<<<<<< HEAD
+=======
+  
+  <!-- Source: https://mvnrepository.com/artifact/com.mysql/mysql-connector-j -->
+<dependency>
+    <groupId>com.mysql</groupId>
+    <artifactId>mysql-connector-j</artifactId>
+    <version>9.6.0</version>
+    <scope>compile</scope>
+</dependency>
+  
+  
+  
+  
+>>>>>>> 0ca1a1e8bfdb729ba912b65e3e4bd81c835dd5d9
     <dependency>
       <groupId>junit</groupId>
       <artifactId>junit</artifactId>
